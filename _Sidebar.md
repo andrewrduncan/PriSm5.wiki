@@ -2,6 +2,8 @@
 
 **Start**
 - [[Getting Started]]
+- [[The PriSm5 App]]
+- [[In-Game Overlay]]
 - [[Your Game Files]]
 - [[Install on Linux]]
 - [[Install on Windows]]

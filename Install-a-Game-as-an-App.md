@@ -1,5 +1,7 @@
 # Install a game as an app
 
+![Install as an app, in the PriSm5 app](images/app-install.jpg)
+
 **Install as an app** (in a game's options) makes a game an app of your computer, with its own icon, that starts straight into the game. It installs for your user only, without administrator rights. You can choose another folder or an external drive.
 
 | System | Where it goes | What it makes |

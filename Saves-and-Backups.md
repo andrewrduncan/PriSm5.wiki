@@ -12,6 +12,8 @@ The PriSm5 app, games installed as apps and Steam entries all use the same saves
 
 ## Automatic backups
 
+![A game's Saves page in the PriSm5 app](images/app-saves.jpg)
+
 Before a session first changes a save, PriSm5 copies it to `save-backups`. To go back to one:
 
 1. Open the game's options (**Triangle / Y**, or **Tab**) and choose **Saves**.

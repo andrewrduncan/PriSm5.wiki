@@ -33,7 +33,9 @@ In the game's options (**Triangle / Y**, or **Tab**), **Convert to .zar** makes 
 - **Time:** a few minutes for a large game on a fast drive. **Stop**, or quitting PriSm5, cancels it and removes the unfinished archive.
 - **After:** PriSm5 asks whether to keep or delete the original, and asks once more before deleting anything. Saves, settings and prepared shaders carry over.
 
-From the command line: `prism5-os --convert <game> [--out <file.zar>]`.
+![Convert to .zar, in the PriSm5 app](images/app-convert.jpg)
+
+Optional, from the command line: `prism5-os --convert <game> [--out <file.zar>]`.
 
 ## Versions
 

@@ -2,6 +2,8 @@
 
 PriSm5 runs PS5 games on a PC, Linux first, with Windows and an experimental Mac version. A game's own x86-64 code runs directly on your processor (on a Mac, through Rosetta 2). Its graphics are translated to Vulkan, or Metal on a Mac, and the PS5's system libraries are written anew. You supply your own games: PriSm5 contains no game data, no keys, and decrypts nothing.
 
+![PriSm5's home screen](images/app-home.jpg)
+
 This wiki holds the how-to guides, the FAQ and the troubleshooting. The [README](https://github.com/andrewrduncan/PriSm5#readme) and the [`docs`](https://github.com/andrewrduncan/PriSm5/tree/main/docs) folder in the code hold the reference pages, which change together with the code.
 
 ## Start here
@@ -9,6 +11,8 @@ This wiki holds the how-to guides, the FAQ and the troubleshooting. The [README]
 | I want to… | Read |
 |---|---|
 | Play a game for the first time | [[Getting Started]] |
+| Learn the PriSm5 app, screen by screen | [[The PriSm5 App]] |
+| Change settings or quit while playing | [[In-Game Overlay]] |
 | Install PriSm5 on my computer | [[Install on Linux]], [[Install on Windows]], [[Install on macOS]] |
 | Know what my game files need to be | [[Your Game Files]] |
 | Fix something that doesn't work | [[Troubleshooting]] |
@@ -16,6 +20,9 @@ This wiki holds the how-to guides, the FAQ and the troubleshooting. The [README]
 | Know which games run | [Compatibility list](https://github.com/andrewrduncan/PriSm5/blob/main/docs/compatibility.md) |
 
 ## How-to guides
+
+Everything here is done in the PriSm5 app with a controller or the keyboard; the command line is optional.
+
 
 - [[Add a Game to Steam]], SteamOS Gaming Mode included
 - [[Install a Game as an App]]

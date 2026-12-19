@@ -33,15 +33,21 @@ Download the package for your system from the [latest release](https://github.co
 
 ## 4. Point the app at your games
 
-Start the **PriSm5** app (`prism5-os`). The first time, choose your games folder. Each game shows as a tile with its own icon and background, read from your copy. A greyed-out tile tells you what's wrong with it; [[Troubleshooting#a-game-is-greyed-out]] lists the reasons.
+Start the **PriSm5** app: **PriSm5.app** on a Mac, `prism5-os.exe` on Windows, `prism5-os` on Linux. The first time, choose your games folder.
+
+![PriSm5's home screen, with three games](images/app-home.jpg)
+ Each game shows as a tile with its own icon and background, read from your copy. A greyed-out tile tells you what's wrong with it; [[Troubleshooting#a-game-is-greyed-out]] lists the reasons.
 
 The first time you play a game, PriSm5 asks whether you own it and whether the copy was made from it. It asks once per game.
 
 ## 5. Play
 
-Choose the game and press **Cross / A** (or **Enter**). Expect the first minutes of the first run to stutter, or even show a black screen for a while: the game's shaders are being translated and compiled as they first appear. They're kept for later runs. To do that work ahead of time, see [[Prepare Shaders]].
+Choose the game and press **Cross / A** (or **Enter**). **Triangle / Y** (or **Tab**) opens the game's options instead: install it as an app, add it to Steam, prepare its shaders, look after its saves. [[The PriSm5 App]] walks through every screen.
 
-Inside a game, **F2** (⌘, on a Mac) or the controller's **PS / Guide** button opens PriSm5's Advanced Settings panel: window mode, frame rate limit, render scale and upscaler.
+![A game's options](images/app-options.jpg)
+ Expect the first minutes of the first run to stutter, or even show a black screen for a while: the game's shaders are being translated and compiled as they first appear. They're kept for later runs. To do that work ahead of time, see [[Prepare Shaders]].
+
+Inside a game, the controller's **PS / Guide** button (or holding **View + Menu**, or **F2**) opens PriSm5's overlay: quit back to PriSm5, or change the window mode, frame rate limit, render scale and upscaler while you play. See [[In-Game Overlay]].
 
 ## Next
 

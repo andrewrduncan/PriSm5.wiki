@@ -21,7 +21,7 @@ Keys are set in `controls.txt` in the settings folder ([[Files and Folders]]). T
 
 | | Controller | Keyboard |
 |---|---|---|
-| Advanced Settings panel (in a game) | **PS / Guide**, or hold **View + Menu** (Create + Options) for a second | **F2**; **⌘,** on a Mac |
+| [[In-Game Overlay]] (in a game) | **PS / Guide**, or hold **View + Menu** (Create + Options) for a second | **F2**; **⌘,** on a Mac |
 | Fullscreen on and off | | **F11**, **Alt+Enter**; **⌘F** on a Mac, **Ctrl+F** elsewhere |
 | Record what a stuck game is waiting for | | **Ctrl+F10** ([[Report a Bug]]) |
 

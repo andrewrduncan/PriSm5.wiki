@@ -8,6 +8,8 @@ Preparing does that work ahead of time.
 
 ## How
 
+![Prepare shaders in the PriSm5 app](images/app-shaders.jpg)
+
 1. In PriSm5, open the game's options (**Triangle / Y**, or **Tab**) and choose **Prepare shaders**.
 2. Choose the number of compiler threads. Fewer threads leave more of the computer free.
 3. Where the game supports it, turn on the **level tour**: PriSm5 then plays the game's levels by itself, hidden and silent, with its own separate save, to meet the shaders it would otherwise meet only while you play. Your saves aren't touched.
@@ -15,7 +17,7 @@ Preparing does that work ahead of time.
 
 **Prepare automatically after an update** prepares again by itself after an update, so you don't have to remember.
 
-From the command line: `prism5-os --prepare <game> [--threads N] [--tour]`.
+Optional, from the command line: `prism5-os --prepare <game> [--threads N] [--tour]`.
 
 ## How long
 

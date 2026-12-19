@@ -2,7 +2,9 @@
 
 Most of a game's speed depends on your processor's single-core speed and your graphics card. These settings help, roughly in order of how much.
 
-## In Advanced Settings (F2, ⌘, or PS / Guide in the game)
+## In the in-game overlay (PS / Guide button, View + Menu, or F2)
+
+See [[In-Game Overlay]]. The same settings are in the app's **Settings > Display settings**, which also suggests values for your computer.
 
 - **Render Scale:** the size the game draws at. Lower is faster. On a 4K screen, 100% is native 4K. Some games choose their own size and scale up themselves.
 - **Upscaler:** draw smaller and let an upscaler fill in to your screen's size. **Performance** is faster and **Quality** looks sharper. On a Mac that's MetalFX; on Windows, DLSS, FSR or XeSS. Linux has no upscaler yet, so use Render Scale there.

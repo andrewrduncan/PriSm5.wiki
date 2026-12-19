@@ -18,11 +18,13 @@ Linux is PriSm5's main platform. It runs natively, with Vulkan graphics and SDL3
    tar -xzf PriSm5-*-linux-x86_64.tar.gz -C ~/Applications/PriSm5
    ```
 3. Do the steps under **Before the first start** below.
-4. Start `prism5-os` from that folder. Choose your games folder, then a game.
+4. Start **`prism5-os`** from that folder (double-click it in your file manager, or run `./prism5-os`). Choose your games folder, then a game. From then on everything is in the app ([[The PriSm5 App]]). To get a game into your desktop's app menu, use **Install as an app** in its options.
 
 The package brings its own SDL3 (`lib/libSDL3.so.0`), built on Ubuntu 22.04 (glibc 2.35), so it runs on most current distributions without extra packages.
 
 ## Before the first start
+
+These are one-time system settings, done in a terminal. Everything else is done in the PriSm5 app.
 
 Of these, the dma-buf limit matters most. Without it, the game runs at a few frames a second.
 
