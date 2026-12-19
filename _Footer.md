@@ -1,0 +1,1 @@
+PriSm5 is free software under the [GPL-3.0-or-later](https://github.com/andrewrduncan/PriSm5/blob/main/docs/license.md). It contains no game data or keys: bring your own games. · [Issues](https://github.com/andrewrduncan/PriSm5/issues) · [Discord](https://discord.gg/rSr5JhxxtZ)
