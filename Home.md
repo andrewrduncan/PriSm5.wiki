@@ -12,7 +12,7 @@ This wiki holds the how-to guides, the FAQ and the troubleshooting. The [README]
 |---|---|
 | Play a game for the first time | [[Getting Started]] |
 | Learn the PriSm5 app, screen by screen | [[The PriSm5 App]] |
-| Change settings or quit while playing | [[In-Game Overlay]] |
+| Change settings or quit while playing (PS / Guide button) | [[In-Game Overlay]] |
 | Install PriSm5 on my computer | [[Install on Linux]], [[Install on Windows]], [[Install on macOS]] |
 | Know what my game files need to be | [[Your Game Files]] |
 | Fix something that doesn't work | [[Troubleshooting]] |

@@ -46,7 +46,9 @@ While the game runs, PriSm5 waits behind it and lets go of the controllers, so o
 
 ![Playing: PriSm5 comes back when the game ends](images/app-playing.jpg)
 
-Inside the game, the **PS / Guide** button opens PriSm5's overlay, where you change settings or quit back to PriSm5: see [[In-Game Overlay]].
+Inside the game, the **PS / Guide** button (or holding **View + Menu**, or **F2**) opens PriSm5's overlay, where you change settings or quit back to PriSm5: see [[In-Game Overlay]].
+
+![The in-game overlay's Settings tab](images/overlay-settings.jpg)
 
 ## Install as an app
 

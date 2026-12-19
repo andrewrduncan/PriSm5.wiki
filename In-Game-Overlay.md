@@ -2,7 +2,7 @@
 
 While you play, PriSm5 has its own overlay: a panel drawn over the game's picture, never into the game's menus. From it you quit back to PriSm5, or change how the game is shown (frame rate limit, render scale, window mode, upscaler, sharpening) without restarting.
 
-<!-- OVERLAY-SHOTS -->
+![The overlay's Settings tab over Demon's Souls on a Mac: Frame Rate Limit, Render Scale, Window Mode, Anti-Aliasing / Upscaler, Upscaling, Sharpening, Texture Memory, with the selected setting's description below](images/overlay-settings.jpg)
 
 ## Opening and closing it
 
@@ -25,6 +25,8 @@ Switch between them with **L1 / R1** (LB / RB), **Tab** on the keyboard, or a cl
 
 The overlay opens on this tab.
 
+![The overlay's Quit Game tab: Quit Game and Return to Game](images/overlay-quit.jpg)
+
 - **Quit Game** ends the game and closes its window. When the game was started from the PriSm5 app it reads **Quit to PriSm5**, and you're back on the home screen. PriSm5 asks once more (**Cross** again quits, **Circle** goes back), then waits for any save being written before it closes. Progress since the game's last save is lost, as on a console.
 - **Return to Game** closes the overlay.
 
@@ -42,7 +44,7 @@ The overlay opens on this tab.
 
 On **Windows** it also has the monitor, the fullscreen resolution and the refresh rate.
 
-The selected setting's description shows under the list.
+The selected setting's description shows under the list, and the bottom line shows the buttons and keys for this screen.
 
 ## Changing a setting
 
